@@ -1,5 +1,7 @@
 # Unreal Engine to Godot Asset & Level Exporter
 
+[![Download on itch.io](https://img.shields.io/badge/Download-itch.io-FA5C5C)](https://vortech-ue.itch.io/unreal-to-godot)
+
 A toolchain for migrating 3D asset packs and level layouts—static and skeletal meshes, collision shapes, PBR materials, lighting, decals, landscapes, foliage, and navigation—from **Unreal Engine** to **Godot Engine 4**.
 
 ![Unreal Engine 5 scene compared side-by-side with the imported scene in Godot 4](assets/social-card.jpg)
